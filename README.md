@@ -3,7 +3,7 @@
 A minimalist React-based web app that suggests nearby locations to visit based on the user's current geolocation. Built as a static site with smooth transitions, custom fonts, and a clean UI.
 
 ## 🚀 Live Demo
-[Visit the App](reactjs-place-picker.netlify.app)
+Visit at - https://reactjs-place-picker.netlify.app
 
 ## ✨ Features
 - Prompts for location permission on first visit
